@@ -1,3 +1,5 @@
+> Ce dépôt est archivé. Retrouvez le projet actuel sur **[Remix-Media / Ether-Remix](https://github.com/Remix-Media/Ether-Remix)**.
+
 # Stremio Stack en auto-hébergement
 
 Stack personnelle **Stremio** en auto-hébergement, pour du FRENCH/MULTi en sources BitTorrent/caches de débrideurs + bonus IPTV.  
